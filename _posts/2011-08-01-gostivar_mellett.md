@@ -7,6 +7,8 @@ trip_date_sort: 2011-08-01
 image: "/assets/images/gostivar_mellett.jpg"
 image_width: 800
 image_height: 533
+lat: 41.74995
+lon: 20.88742
 tags:
   - "buli"
   - "Észak-Macedónia"

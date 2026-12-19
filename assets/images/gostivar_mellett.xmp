@@ -39,11 +39,14 @@
    exif:FocalPlaneResolutionUnit="2"
    exif:PixelXDimension="5184"
    exif:PixelYDimension="3456"
+   exif:GPSLatitude="41,44.997N"
+   exif:GPSLongitude="20,53.2452E"
+   exif:GPSVersionID="2.2.0.0"
    xmp:ModifyDate="2011-08-01T06:24:25.41+02:00"
    xmp:CreateDate="2011-08-01T06:24:25.41+02:00"
    xmp:Rating="1"
    xmp:Label="Blue"
-   xmp:MetadataDate="2026-10-24T22:36:01+02:00"
+   xmp:MetadataDate="2026-12-19T20:55:54+01:00"
    aux:SerialNumber="1680803178"
    aux:LensInfo="28/1 135/1 0/0 0/0"
    aux:Lens="EF28-135mm f/3.5-5.6 IS USM"
@@ -184,9 +187,9 @@
    dc:format="image/x-canon-cr2"
    photoshop:SidecarForExtension="CR2"
    photoshop:EmbeddedXMPDigest="00000000000000000000000000000000"
-   xmpMM:InstanceID="xmp.iid:02d8226e-0d24-7a4d-bb45-a05b29ba6236"
-   xmpMM:DocumentID="xmp.did:02d8226e-0d24-7a4d-bb45-a05b29ba6236"
-   xmpMM:OriginalDocumentID="xmp.did:02d8226e-0d24-7a4d-bb45-a05b29ba6236">
+   xmpMM:InstanceID="xmp.iid:75e2ed27-bb75-fc41-90b2-f29b222ab93b"
+   xmpMM:DocumentID="xmp.did:75e2ed27-bb75-fc41-90b2-f29b222ab93b"
+   xmpMM:OriginalDocumentID="xmp.did:75e2ed27-bb75-fc41-90b2-f29b222ab93b">
    <exif:ISOSpeedRatings>
     <rdf:Seq>
      <rdf:li>1600</rdf:li>
@@ -312,8 +315,8 @@
     <rdf:Seq>
      <rdf:li
       stEvt:action="saved"
-      stEvt:instanceID="xmp.iid:02d8226e-0d24-7a4d-bb45-a05b29ba6236"
-      stEvt:when="2026-10-24T22:36:01+02:00"
+      stEvt:instanceID="xmp.iid:75e2ed27-bb75-fc41-90b2-f29b222ab93b"
+      stEvt:when="2026-12-19T20:55:54+01:00"
       stEvt:softwareAgent="Adobe Photoshop Lightroom Classic 14.2 (Windows)"
       stEvt:changed="/metadata"/>
     </rdf:Seq>
